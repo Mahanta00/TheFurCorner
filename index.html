@@ -1,24 +1,43 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>The Fur Corner | Everything For The Love of Pets</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;500;600;700&display=swap" rel="stylesheet"> 
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 
-body {
-  margin: 0;
-  font-family: "Lato", Arial, sans-serif;
-  background-color: #F3EBDD;
-  color: #655548;
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
 }
+
+body {
+    margin: 0;
+    font-family: "Lato", Arial, sans-serif;
+    background-color: #F3EBDD;
+    color: #655548;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #514033;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* HEADER */
 
 .header {
     background-color: #FAF8F4;
@@ -26,7 +45,7 @@ body {
     align-items: center;
     justify-content: center;
     gap: 20px;
-    padding: 20px 40px;
+    padding: 15px 40px;
 }
 
 .logo {
@@ -41,12 +60,9 @@ body {
     text-align: center;
 }
 
-
 .header h1 {
-    font-family: 'Cormorant Garamond', serif;
     font-size: 46px;
     letter-spacing: 4px;
-    color: #514033;
     margin: 0;
 }
 
@@ -55,75 +71,109 @@ body {
     font-size: 12px;
     letter-spacing: 2px;
     margin: 5px 0 0;
-    text-align: center;
 }
 
 
+/* NAVIGATION */
+
 .topnav {
-  display: flex;
-  justify-content: center;
-  background-color: #E3D3BD;
-  flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    background-color: #E3D3BD;
+    flex-wrap: wrap;
 }
 
 .topnav a {
-  color: #514033;
-  text-align: center;
-  padding: 16px 20px;
-  text-decoration: none;
-  font-size: 15px;
-  transition:  0.3s;
+    color: #514033;
+    text-align: center;
+    padding: 16px 20px;
+    font-size: 15px;
+    transition: 0.3s;
 }
 
 .topnav a:hover {
-  background-color: #C9AE8F;
-  color: #FFFFFF;
+    background-color: #C9AE8F;
+    color: white;
 }
 
 .topnav a.active {
-  background-color: #A9784E;
-  color: white;
+    background-color: #A9784E;
+    color: white;
 }
+
+
+/* HERO SECTION */
 
 .hero {
-   text-align: center;
-   padding: 55px 20px 25px;
-   background-color: #F3EBDD;
-   margin-top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 65px 8%;
+    background-color: #F3EBDD;
 }
 
-.hero h2 {
-   font-family: 'Cormorant Garamond', serif;
-   font-size: 50px;
-   font-weight: 600;
-   color: #514033;
-   margin-top: 0 0 15px;
+.hero-text {
+    flex: 1;
 }
 
-.hero p {
-   font-size: 17px;
-   line-height: 1.9;
-   max-width: 750px;
-   margin: 0 auto;
-   color: #655548;
+.hero-text h2 {
+    font-size: 52px;
+    line-height: 1.1;
+    margin: 0 0 20px;
+}
+
+.hero-text p {
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 520px;
+    margin-bottom: 30px;
 }
 
 .hero-image {
-    max-width: 1000px;
-    width: 90%;
-    margin: 25px auto 55px;
-    overflow: hidden;
-    border-radius: 15px;
-    box-shadow: 0 5px 18px rgba(81, 64, 51, 0.12);
+    flex: 1;
+    max-width: 520px;
 }
 
 .hero-image img {
     width: 100%;
-    height: 100%;
+    height: 350px;
     object-fit: cover;
-    object-position: center;
-    display: block;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(81, 64, 51, 0.15);
 }
+
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background-color: #A9784E;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 5px;
+    margin: 5px 8px 5px 0;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background-color: #514033;
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 1px solid #A9784E;
+    color: #514033;
+}
+
+.btn-outline:hover {
+    background-color: #A9784E;
+    color: white;
+}
+
+
+/* WELCOME SECTION */
 
 .welcome {
     background-color: #FAF8F4;
@@ -134,9 +184,7 @@ body {
 }
 
 .welcome h2 {
-    font-family: 'Cormorant Garamond', serif;
     font-size: 40px;
-    color: #514033;
     margin: 0 0 15px;
 }
 
@@ -145,95 +193,668 @@ body {
     margin: auto;
     font-size: 16px;
     line-height: 1.9;
-    color: #655548;
 }
-    
-  
 
-  
+
+/* WHAT WE OFFER */
+
+.offer {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section-heading {
+    font-size: 42px;
+    margin: 0 0 12px;
+}
+
+.section-description {
+    max-width: 700px;
+    margin: 0 auto 35px;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.offer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.offer-card {
+    background-color: #FAF8F4;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(81, 64, 51, 0.08);
+    transition: 0.3s;
+    text-align: left;
+}
+
+.offer-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(81, 64, 51, 0.15);
+}
+
+.offer-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-size: 25px;
+    margin: 0 0 10px;
+}
+
+.card-content p {
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 95px;
+}
+
+.card-link {
+    color: #A9784E;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.card-link:hover {
+    color: #514033;
+}
+
+
+/* PET SERVICES SECTION */
+
+.services {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 8%;
+    background-color: #E3D3BD;
+}
+
+.services-image {
+    flex: 1;
+}
+
+.services-image img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.services-text {
+    flex: 1;
+}
+
+.services-text h2 {
+    font-size: 42px;
+    margin: 0 0 15px;
+}
+
+.services-text p {
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+
+/* PET CARE GUIDES */
+
+.guides {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.guide-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.guide-card {
+    background-color: #FAF8F4;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 14px rgba(81, 64, 51, 0.08);
+}
+
+.guide-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.guide-content {
+    padding: 20px;
+}
+
+.guide-content h3 {
+    font-size: 24px;
+    margin: 0 0 10px;
+}
+
+.guide-content p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* ADOPTION BANNER */
+
+.adoption-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    background-color: #514033;
+    padding: 55px 8%;
+    color: #F3EBDD;
+}
+
+.adoption-banner h2 {
+    color: #F3EBDD;
+    font-size: 42px;
+    margin: 0 0 12px;
+}
+
+.adoption-banner p {
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+.adoption-banner .btn {
+    background-color: #C9AE8F;
+    color: #514033;
+    white-space: nowrap;
+}
+
+.adoption-banner .btn:hover {
+    background-color: #FAF8F4;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #514033;
+    color: #F3EBDD;
+    text-align: center;
+    padding: 40px 20px 25px;
+    border-top: 3px solid #B69A66;
+}
+
+footer h2 {
+    color: #F3EBDD;
+    font-size: 35px;
+    margin: 0 0 5px;
+}
+
+footer p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+footer a {
+    color: #D9BD96;
+}
+
+footer a:hover {
+    color: white;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 900px) {
+
+    .offer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        padding: 45px 5%;
+    }
+
+    .hero-text h2 {
+        font-size: 42px;
+    }
+}
+
+@media screen and (max-width: 650px) {
+
+    .header {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 90px;
+        height: 90px;
+    }
+
+    .header h1 {
+        font-size: 30px;
+        letter-spacing: 2px;
+    }
+
+    .header p {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .topnav a {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .hero,
+    .services,
+    .adoption-banner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero {
+        padding: 40px 6%;
+    }
+
+    .hero-text h2 {
+        font-size: 38px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+    }
+
+    .hero-image img {
+        height: 260px;
+    }
+
+    .section-heading,
+    .services-text h2,
+    .adoption-banner h2 {
+        font-size: 34px;
+    }
+
+    .offer-container,
+    .guide-container {
+        grid-template-columns: 1fr;
+    }
+
+    .card-content p {
+        min-height: auto;
+    }
+
+    .services-image img {
+        height: 250px;
+    }
+
+    .footer-links a {
+        display: inline-block;
+        margin: 7px;
+    }
+}
+
 </style>
 </head>
+
 <body>
 
 
-<div class="header">
-<img src="images/final.png"
-     alt="The Fur Corner Logo"
-     class="logo">
 
-<div class="header-text">
-  <h1>The Fur Corner</h1>
-  <p>A little more love for every companion</p>
-  </div>
+
+<div class="header">
+
+    <img src="images/final.png"
+         alt="The Fur Corner Logo"
+         class="logo">
+
+    <div class="header-text">
+        <h1>The Fur Corner</h1>
+        <p>A little more love for every companion</p>
+    </div>
 
 </div>
+
+
 
 
 <div class="topnav">
-  <a class="active" href="index.html">Home</a>
-  <a href="adoption.html">Adopt a Pet</a>
-  <a href="pet-care.html">Pet Care</a>
-  <a href="training.html">Training</a>
-  <a href="shop.html">Pet Shop</a>
-  <a href="services.html">Services</a>
-  <a href="contact.html">Contact</a>
+
+    <a class="active" href="index.html">Home</a>
+    <a href="adoption.html">Adopt a Pet</a>
+    <a href="pet-care.html">Pet Care</a>
+    <a href="training.html">Training</a>
+    <a href="shop.html">Pet Shop</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+
 </div>
+
+
+
 
 <section class="hero">
 
-   <h2>A World of Love for Every Companion</h2>
+    <div class="hero-text">
 
-     <p>
-        Discover everything your furry companions need.
-        Explore pet adoption, helpful care guides,
-        training advice, products and trusted pet services
-        all in one place.
-      </p>
+        <h2>A World of Love for Every Companion</h2>
+
+        <p>
+            Discover everything your furry companions need.
+            From finding a new best friend to learning how to
+            care for them, explore helpful resources, training
+            advice, pet essentials and services all in one place.
+        </p>
+
+        <a href="adoption.html" class="btn">Find Your Companion</a>
+
+        <a href="services.html" class="btn btn-outline">Explore Services</a>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="images/image8.jpg" alt="Happy pets together">
+    </div>
+
 </section>
+
 
 
 
 <section class="welcome">
 
-   <h2>Welcome to The Fur Corner</h2>
+    <h2>Welcome to The Fur Corner</h2>
+
+    <p>
+        We believe every pet deserves love, care and happiness.
+        Whether you already have a furry friend or are hoping
+        to welcome a new companion into your family, we are here
+        to help you discover useful resources, pet-care information
+        and connections to existing pet services.
+    </p>
+
+</section>
+
+
+
+<section class="offer">
+  <h2 class="section-heading">Explore What We Offer</h2>
+  <p class="section-description">
+     Everything you need to make your pet's life happier,
+     healthier and full of love. Discover our different
+     sections and find the support you are looking for.
+  </p>
+
+  <div class="offer-container">
+
+  <div class="offer-card">
+
+    <img src="images/image9.jpg" alt="Rescue dogs looking for a home">
+
+    <div class="card-content">
+    <h3>Adoption & Rescue</h3>
+    <p>
+       Discover pets looking for loving homes
+       and connect with animal rescue organisations.
+    </p>
+
+     <a href="adoption.html" class="card-link">
+            Discover More →
+     </a>
+    </div>
+
+    </div>
+
+
+    <div class="offer-card">
+
+    <img src="images/image10.jpg" alt="Dog receiving gentle grooming">
+
+    <div class="card-content">
+    <h3>Pet Care</h3>
+    <p>
+       Explore helpful advice on nutrition,
+       grooming, health and everyday wellbeing.
+    </p>
+
+     <a href="pet-care.html" class="card-link">
+             Learn More →
+     </a>
+     </div>
+
+   </div>
+
+
+  <div class="offer-card">
+
+   <img src="images/image11.jpg" alt="Dog training with its owner">
+
+    <div class="card-content">
+     <h3>Training</h3>
+     <p>
+        Find practical training tips and learn
+        how to build a stronger bond with your pet.
+     </p>
+
+    <a href="training.html" class="card-link">
+            Start Learning →
+    </a>
+      </div>
+
+    </div>
+
+
+<div class="offer-card">
+  <img src="images/image13.png" alt="Pet toys and accessories">
+
+    <div class="card-content">
+      <h3>Pet Shop</h3>
+       <p>
+         Browse pet essentials, toys, accessories
+         and little things to make them happy.
+       </p>
+
+   <a href="shop.html" class="card-link">
+           Explore Shop →
+   </a>
+     </div>
+
+   </div>
+
+    </div>
+
+</section>
+
+
+
+
+<section class="services">
+
+    <div class="services-image">
+
+        <img src="images/image14.webp"
+             alt="Veterinarian caring for a dog">
+
+    </div>
+
+    <div class="services-text">
+
+        <h2>Find the Right Support for Your Pet</h2>
+
+        <p>
+            Finding reliable pet services should be simple.
+            Explore existing veterinary practices, groomers,
+            pet sitters, dog walkers and trainers through
+            our service directory.
+        </p>
+
+        <a href="services.html" class="btn">
+            Discover Pet Services
+        </a>
+
+    </div>
+
+</section>
+
+
+
+
+<section class="guides">
+
+  <h2 class="section-heading">A Little Knowledge Goes a Long Way</h2>
+
+  <p class="section-description">
+    Good care starts with the right information.
+    Explore helpful ideas and guides to help your
+    furry friends live their happiest lives.
+  </p>
+
+  <div class="guide-container">
+
+    <div class="guide-card">
+    <img src="images/image12.jpg"
+         alt="Young puppy sitting on a blanket">
+
+    <div class="guide-content">
+    <h3>Starting Your Pet Care Journey</h3>
+    <p>
+      Discover some of the basics every new
+      pet owner should know.
+    </p>
+
+    <a href="pet-care.html" class="card-link">
+       Read More →
+    </a>
+
+  </div>
+
+  </div>
+
+
+  <div class="guide-card">
+
+   <img src="images/image4.jpg"
+        alt="Cat relaxing comfortably at home">
+
+      <div class="guide-content">
+
+         <h3>Keeping Your Pets Happy</h3>
+
+         <p>
+            Learn about enrichment, exercise
+            and creating a comfortable environment.
+         </p>
+
+      <a href="pet-care.html" class="card-link">
+             Read More →
+      </a>
+
+        </div>
+
+        </div>
+
+
+ <div class="guide-card">
+
+    <img src="images/image16.jpg"
+         alt="Dog enjoying time outdoors">
+
+    <div class="guide-content">
+
+    <h3>Building a Stronger Bond</h3>
 
      <p>
-       We believe every pet deserves love, care and happiness.
-       Whether you already have a furry friend or are hoping
-       to welcome a new companion into your family,
-       we are here to help you discover useful resources,
-       pet-care information and services.
-        </p>
+         Explore simple ways to understand,
+         connect with and train your companion.
+     </p>
 
-    </section>
+      <a href="training.html" class="card-link">
+             Read More →
+      </a>
 
-<div class="hero-image">
-    <img src="images/image4.jpg" alt="Happy pets">
+         </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<section class="adoption-banner">
+
     <div>
 
-  
-  
+        <h2>Every Companion Deserves a Loving Home</h2>
 
-<div>
-  <footer>
-   
-   <h2>The Fur Corner</h2>
-   <p>A little more love for every companion.</p>
-   <p>Contact us:<a href="thefurcorner@gmail.com">Email</a>
+        <p>
+            Thinking about welcoming a new pet into your family?
+            Explore adoption opportunities and connect with
+            organisations helping animals find their forever homes.
         </p>
 
-   <p>
-            &copy; 2026 The Fur Corner.
-            All Rights Reserved.
-   </p>
+    </div>
 
-   
-  </footer>
-</div>   
+    <a href="adoption.html" class="btn">
+        Explore Adoption
+    </a>
 
+</section>
 
 
 
+
+<footer>
+
+    <h2>The Fur Corner</h2>
+
+    <p>A little more love for every companion.</p>
+
+    <div class="footer-links">
+
+        <a href="index.html">Home</a>
+        <a href="adoption.html">Adoption</a>
+        <a href="pet-care.html">Pet Care</a>
+        <a href="training.html">Training</a>
+        <a href="shop.html">Pet Shop</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+
+    </div>
+
+    <p>
+        Contact us:
+        <a href="mailto:thefurcorner@gmail.com">
+            thefurcorner@gmail.com
+        </a>
+    </p>
+
+    <p>
+        &copy; 2026 The Fur Corner. All Rights Reserved.
+    </p>
+
+</footer>
 
 
 </body>
