@@ -334,34 +334,34 @@ a {
 
 
 .adoption-banner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 35px;
-    background-color: #514033;
-    padding: 55px 8%;
-    color: #F3EBDD;
+    background-color: #E3D3BD;
+    text-align: center;
+    padding: 55px 20px;
 }
 
 .adoption-banner h2 {
-    color: #F3EBDD;
-    font-size: 42px;
-    margin: 0 0 12px;
+    margin-bottom: 15px;
+    color: #514033;
 }
 
 .adoption-banner p {
-    line-height: 1.8;
-    max-width: 650px;
+    max-width: 750px;
+    margin: 0 auto 15px;
+    color: #655548;
+    font-size: 15px;
+    line-height: 1.9;
 }
 
 .adoption-banner .btn {
-    background-color: #C9AE8F;
-    color: #514033;
-    white-space: nowrap;
+    display: inline-block;
+    background-color: #A9784E;
+    color: #FAF8F4;
+    margin-top: 10px;
 }
 
 .adoption-banner .btn:hover {
-    background-color: #FAF8F4;
+    background-color: #514033;
+    color: #F3EBDD;
 }
 
 
