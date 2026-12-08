@@ -1,0 +1,302 @@
+.shop-hero {
+    background-color: #F3EBDD;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 55px 8%;
+    text-align: left;
+}
+
+.shop-hero-text {
+    flex: 1;
+}
+
+.shop-subtitle {
+    color: #A9784E;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.shop-hero-text h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    font-weight: 600;
+    color: #514033;
+    line-height: 1.15;
+    margin: 0 0 18px;
+}
+
+.shop-hero-text-description {
+    color: #655548;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.shop-hero-image {
+    flex: 1;
+    width: 100%;
+    max-width: 520px;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(81, 64, 51, 0.15);
+}
+
+.shop-hero-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+
+.shop-container {
+    padding: 65px 7%;
+    background-color: #FAF8F4;
+}
+
+.shop-heading {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 45px;
+}
+
+.shop-heading h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.shop-intro {
+    color: #655548;
+    font-size: 16px;
+    line-height: 1.9;
+    margin: 0 auto;
+}
+
+
+
+.shop-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.shop-card {
+    background-color: #FFFFFF;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(81, 64, 51, 0.09);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.shop-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 9px 22px rgba(81, 64, 51, 0.15);
+}
+
+.shop-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.shop-card-content {
+    padding: 25px;
+}
+
+.shop-card h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 12px;
+}
+
+.shop-card p {
+    color: #655548;
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 75px;
+}
+
+.shop-card a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #A9784E;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.shop-card a:hover {
+    color: #514033;
+    text-decoration: underline;
+}
+
+.shop-card a:focus-visible {
+    outline: 2px solid #A9784E;
+    outline-offset: 4px;
+}
+
+
+
+
+.shop-reminder {
+    background-color: #E3D3BD;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.shop-reminder h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 36px;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.shop-reminder p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    color: #655548;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.shop-button {
+    display: inline-block;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.shop-button:hover {
+    background-color: #514033;
+}
+
+.shop-button:focus-visible {
+    outline: 3px solid #B69A66;
+    outline-offset: 4px;
+}
+
+
+
+@media (max-width: 850px) {
+
+    .shop-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .shop-hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .shop-hero-text {
+        text-align: center;
+    }
+
+    .shop-hero-text h2 {
+        font-size: 42px;
+    }
+
+    .shop-hero-image {
+        max-width: 650px;
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .shop-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-hero {
+        padding: 40px 5%;
+    }
+
+    .shop-hero-text h2 {
+        font-size: 35px;
+    }
+
+    .shop-hero-image {
+        height: 250px;
+    }
+
+    .shop-heading h2 {
+        font-size: 33px;
+    }
+
+    .shop-container {
+        padding: 40px 6%;
+    }
+
+    .shop-card img {
+        height: 210px;
+    }
+
+    .shop-card p {
+        min-height: auto;
+    }
+
+    .shop-reminder h2 {
+        font-size: 32px;
+    }
+
+}
+
+
+.shop-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.shop-card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.shop-card a {
+    align-self: flex-start;
+    margin-top: auto;
+    padding-top: 18px;
+}
+
+.shop-card img {
+    transition: transform 0.4s ease;
+}
+
+.shop-card:hover img {
+    transform: scale(1.04);
+}
+
+.shop-card {
+    overflow: hidden;
+}
+
+.shop-hero-image img {
+    transition: transform 0.4s ease;
+}
+
+.shop-hero-image:hover img {
+    transform: scale(1.03);
+}

@@ -1,0 +1,318 @@
+.exercise-hero {
+    background-color: #F3EBDD;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 55px 8%;
+    text-align: left;
+}
+
+.exercise-hero-text {
+    flex: 1;
+}
+
+.exercise-subtitle,
+.section-label {
+    color: #A9784E;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.exercise-hero-text h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    font-weight: 600;
+    color: #514033;
+    line-height: 1.15;
+    margin: 0 0 18px;
+}
+
+.exercise-hero-description {
+    color: #655548;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.exercise-hero-image {
+    flex: 1;
+    width: 100%;
+    max-width: 520px;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(81, 64, 51, 0.15);
+}
+
+.exercise-hero-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+
+
+.exercise-intro {
+    background-color: #FAF8F4;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.exercise-intro h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.exercise-intro > p:last-child {
+    max-width: 800px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #655548;
+}
+
+
+
+
+.exercise-container {
+    background-color: #F3EBDD;
+    padding: 60px 8%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.exercise-card {
+    background-color: #FAF8F4;
+    padding: 30px;
+    border: 1px solid #E3D3BD;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(81, 64, 51, 0.07);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.exercise-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(81, 64, 51, 0.12);
+}
+
+.exercise-card-number {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    border-radius: 50%;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.exercise-card h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 27px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.exercise-card p,
+.exercise-card li {
+    color: #655548;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.exercise-card ul {
+    padding-left: 22px;
+    margin-bottom: 0;
+}
+
+.exercise-card li {
+    margin-bottom: 9px;
+}
+
+
+
+.routine-list {
+    margin-top: 15px;
+}
+
+.routine-item {
+    padding: 13px 15px;
+    margin-bottom: 12px;
+    background-color: #F3EBDD;
+    border-left: 3px solid #A9784E;
+    border-radius: 5px;
+}
+
+.routine-item span {
+    display: block;
+    color: #A9784E;
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+.routine-item p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+
+
+.exercise-reminder {
+    background-color: #E3D3BD;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.exercise-reminder h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 36px;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.exercise-reminder p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    color: #655548;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.exercise-button {
+    display: inline-block;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.exercise-button:hover {
+    background-color: #514033;
+    transform: translateY(-3px);
+}
+
+.exercise-button:focus-visible {
+    outline: 3px solid #514033;
+    outline-offset: 4px;
+}
+
+
+
+
+@media (max-width: 850px) {
+
+    .exercise-hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .exercise-hero-image {
+        width: 100%;
+        max-width: 650px;
+    }
+
+    .exercise-hero-text h2 {
+        font-size: 42px;
+    }
+
+}
+
+
+
+
+@media (max-width: 550px) {
+
+    .exercise-hero {
+        padding: 40px 5%;
+    }
+
+    .exercise-hero-text h2 {
+        font-size: 35px;
+    }
+
+    .exercise-hero-image {
+        height: 250px;
+    }
+
+    .exercise-intro {
+        padding: 40px 20px;
+    }
+
+    .exercise-intro h2 {
+        font-size: 33px;
+    }
+
+    .exercise-container {
+        grid-template-columns: 1fr;
+        padding: 40px 6%;
+        gap: 20px;
+    }
+
+    .exercise-card {
+        padding: 23px;
+    }
+
+    .exercise-card h3 {
+        font-size: 25px;
+    }
+
+}
+
+
+
+
+.info-toggle {
+    background-color: #A9784E;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 5px;
+    font-family: "Lato", sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.info-toggle:hover {
+    background-color: #514033;
+}
+
+.info-toggle:focus-visible {
+    outline: 3px solid #B69A66;
+    outline-offset: 3px;
+}
+
+.extra-info {
+    background-color: #FAF8F4;
+    border-left: 3px solid #B69A66;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.extra-info p {
+    margin: 0;
+    line-height: 1.8;
+}
+

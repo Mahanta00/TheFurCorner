@@ -1,187 +1,449 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>The Fur Corner | Everything For The Love of Pets</title>
+    <title>Contact Us | The Fur Corner</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;500;600;700&display=swap" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<style>
+    <link rel="icon" type="image/png" href="images/favicon.png">
 
-body {
-  margin: 0;
-  font-family: "Lato", Arial, sans-serif;
-  background-color: #F3EBDD;
-  color: #655548;
-}
-
-.header {
-    background-color: #FAF8F4;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-    padding: 20px 40px;
-}
-
-.logo {
-    width: 140px;
-    height: 140px;
-    object-fit: contain;
-}
-
-.header-text {
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-}
-
-
-.header h1 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 46px;
-    letter-spacing: 4px;
-    color: #514033;
-    margin: 0;
-}
-
-.header p {
-    color: #A9784E;
-    font-size: 12px;
-    letter-spacing: 2px;
-    margin: 5px 0 0;
-    text-align: center;
-}
-
-
-.topnav {
-  display: flex;
-  justify-content: center;
-  background-color: #E3D3BD;
-  flex-wrap: wrap;
-}
-
-.topnav a {
-  color: #514033;
-  text-align: center;
-  padding: 16px 20px;
-  text-decoration: none;
-  font-size: 15px;
-  transition:  0.3s;
-}
-
-.topnav a:hover {
-  background-color: #C9AE8F;
-  color: #FFFFFF;
-}
-
-.topnav a.active {
-  background-color: #A9784E;
-  color: white;
-}
-
-.hero {
-   text-align: center;
-   padding: 55px 20px 25px;
-   background-color: #F3EBDD;
-   margin-top: 0;
-}
-
-.hero h2 {
-   font-family: 'Cormorant Garamond', serif;
-   font-size: 50px;
-   font-weight: 600;
-   color: #514033;
-   margin-top: 0 0 15px;
-}
-
-.hero p {
-   font-size: 17px;
-   line-height: 1.9;
-   max-width: 750px;
-   margin: 0 auto;
-   color: #655548;
-}
-
-.hero-image {
-    max-width: 1000px;
-    width: 90%;
-    margin: 25px auto 55px;
-    overflow: hidden;
-    border-radius: 15px;
-    box-shadow: 0 5px 18px rgba(81, 64, 51, 0.12);
-}
-
-.hero-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-}
-
-.welcome {
-    background-color: #FAF8F4;
-    text-align: center;
-    padding: 55px 20px;
-    border-top: 1px solid #E3D3BD;
-    border-bottom: 1px solid #E3D3BD;
-}
-
-.welcome h2 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 40px;
-    color: #514033;
-    margin: 0 0 15px;
-}
-
-.welcome p {
-    max-width: 750px;
-    margin: auto;
-    font-size: 16px;
-    line-height: 1.9;
-    color: #655548;
-}
-    
-  
-
-  
-</style>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
 </head>
+
 <body>
 
+    <div class="header">
 
-<div class="header">
-<img src="images/final.png"
-     alt="The Fur Corner Logo"
-     class="logo">
+        <img src="images/final.png"
+             alt="The Fur Corner Logo"
+             class="logo">
 
-<div class="header-text">
-  <h1>The Fur Corner</h1>
-  <p>A little more love for every companion</p>
-  </div>
+        <div class="header-text">
+            <h1>The Fur Corner</h1>
+            <p>A little more love for every companion</p>
+        </div>
 
-</div>
+    </div>
 
 
-<div class="topnav">
-  <a href="index.html">Home</a>
-  <a href="adoption.html">Adopt a Pet</a>
-  <a href="pet-care.html">Pet Care</a>
-  <a href="training.html">Training</a>
-  <a href="shop.html">Pet Shop</a>
-  <a href="services.html">Services</a>
-  <a class="active" href="contact.html">Contact</a>
-</div>
+    <nav class="topnav" aria-label="Main navigation">
 
-<section class="hero">
-  <h2>We'd Love to Hear from You!</h2>
-  <p>Have questions, feedback, partnership inquiries, or just want to say hello? 
-    Reach out to us through our contact form or give us a call. 
-    We're always happy to connect with fellow pet lovers and provide assistance.
-    We value your input and look forward to connecting with you!</p>
+        <a href="index.html">Home</a>
+        <a href="adoption.html">Adopt a Pet</a>
+        <a href="pet-care.html">Pet Care</a>
+        <a href="training.html">Training</a>
+        <a href="shop.html">Pet Shop</a>
+        <a href="services.html">Services</a>
+        <a class="active" href="contact.html" aria-current="page">Contact</a>
+
+    </nav>
+
+
+    <section class="contact-hero">
+
+        <p class="contact-subtitle">LET'S START A CONVERSATION</p>
+
+        <h2>We'd Love to Hear from You!</h2>
+
+        <p>
+            Have a question, suggestion or enquiry?
+            Whether you are looking for pet care information,
+            exploring adoption or interested in our platform,
+            we would be happy to hear from you.
+        </p>
+
+    </section>
+
+    <section class="contact-intro">
+
+        <div class="contact-intro-text">
+
+            <p class="contact-label">GET IN TOUCH</p>
+
+            <h2>How Can We Help You?</h2>
+
+            <p>
+                The Fur Corner brings pet owners and animal lovers
+                closer to useful information, products and independent
+                pet service providers.
+            </p>
+
+            <p>
+                Choose an enquiry category and tell us how we can help.
+                Please use the form to share your questions, feedback
+                or partnership enquiries.
+            </p>
+
+        </div>
+
+        <div class="contact-info-card">
+
+            <h3>Contact The Fur Corner</h3>
+
+            <p>
+                <strong>General enquiries</strong>
+                Questions about our website and information.
+            </p>
+
+            <p>
+                <strong>Adoption enquiries</strong>
+                Questions about our adoption information and listings.
+            </p>
+
+            <p>
+                <strong>Service provider enquiries</strong>
+                Interested in being featured or working with us?
+                Get in touch.
+            </p>
+
+            <p>
+                <strong>Feedback and suggestions</strong>
+                Share your ideas to help us improve.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <main class="contact-form-section" id="contact-form">
+
+        <div class="contact-section-heading">
+
+            <p class="contact-label">SEND US A MESSAGE</p>
+
+            <h2>How Can We Help?</h2>
+
+            <p>
+                Complete the form below and provide as much detail
+                as possible so we can understand your enquiry.
+            </p>
+
+        </div>
+
+
+        <div class="contact-form-wrapper">
+
+            <form id="contactForm" novalidate>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="fullName">Full Name *</label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                            aria-describedby="nameError">
+
+                        <small class="field-error" id="nameError"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">Email Address *</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@email.com"
+                            autocomplete="email"
+                            required
+                            aria-describedby="emailError">
+
+                        <small class="field-error" id="emailError"></small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="enquiryType">Enquiry Category *</label>
+
+                    <select id="enquiryType" name="enquiryType" required
+                            aria-describedby="categoryError">
+
+                        <option value="">Select an enquiry category</option>
+                        <option value="General Enquiry">General Enquiry</option>
+                        <option value="Adoption Enquiry">Adoption Enquiry</option>
+                        <option value="Pet Care Information">Pet Care Information</option>
+                        <option value="Service Provider Enquiry">Service Provider Enquiry</option>
+                        <option value="Pet Shop Enquiry">Pet Shop Enquiry</option>
+                        <option value="Feedback or Suggestion">Feedback or Suggestion</option>
+                        <option value="Other">Other</option>
+
+                    </select>
+
+                    <small class="field-error" id="categoryError"></small>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="subject">Subject *</label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="What is your enquiry about?"
+                        required
+                        aria-describedby="subjectError">
+
+                    <small class="field-error" id="subjectError"></small>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">Your Message *</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message here..."
+                        required
+                        aria-describedby="messageError"></textarea>
+
+                    <small class="field-error" id="messageError"></small>
+
+                </div>
+
+
+                <p class="required-note">* Required fields</p>
+
+                <button type="submit" class="contact-submit-button">
+                    Submit Enquiry
+                </button>
+
+            </form>
+
+            <section id="submissionResult"
+                     class="submission-result"
+                     aria-live="polite"
+                     aria-atomic="true"
+                     tabindex="-1"
+                     hidden>
+
+                <h3>Thank You for Contacting Us!</h3>
+
+                <p>
+                    Your enquiry has passed the form validation.
+                    Here is a summary of the information you entered.
+                </p>
+
+                <div id="submittedDetails"></div>
+
+                <p class="demo-notice">
+                    This is a coursework demonstration.
+                    Your enquiry has not been emailed or sent to
+                    The Fur Corner or an external provider.
+                </p>
+
+                <button type="button" id="newEnquiry"
+                        class="contact-submit-button">
+                    Submit Another Enquiry
+                </button>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <section class="contact-faq">
+
+        <div class="contact-section-heading">
+
+            <p class="contact-label">A LITTLE MORE INFORMATION</p>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <p>
+                Find answers to some common questions about The Fur Corner.
+            </p>
+
+        </div>
+
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+
+                <button class="faq-question"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="faqAnswer1">
+
+                    What is The Fur Corner?
+
+                    <span aria-hidden="true">+</span>
+
+                </button>
+
+                <div class="faq-answer" id="faqAnswer1" hidden>
+
+                    <p>
+                        The Fur Corner is a platform designed to connect
+                        pet owners and animal lovers with useful pet care
+                        information, adoption resources, products and
+                        independent service providers.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="faqAnswer2">
+
+                    Does The Fur Corner provide grooming or training services?
+
+                    <span aria-hidden="true">+</span>
+
+                </button>
+
+                <div class="faq-answer" id="faqAnswer2" hidden>
+
+                    <p>
+                        No. The Fur Corner helps visitors explore independent
+                        providers. Customers should contact those providers
+                        directly to discuss services, availability and prices.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="faqAnswer3">
+
+                    Can I ask questions about pet care?
+
+                    <span aria-hidden="true">+</span>
+
+                </button>
+
+                <div class="faq-answer" id="faqAnswer3" hidden>
+
+                    <p>
+                        Yes. You can explore our Pet Care section for general
+                        information and use this contact form to share
+                        questions or feedback. For medical concerns,
+                        contact a qualified veterinary professional.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="faqAnswer4">
+
+                    Can businesses contact The Fur Corner?
+
+                    <span aria-hidden="true">+</span>
+
+                </button>
+
+                <div class="faq-answer" id="faqAnswer4" hidden>
+
+                    <p>
+                        Yes. Independent pet businesses and service providers
+                        can use the contact form and select
+                        Service Provider Enquiry.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="contact-reminder">
+
+        <h2>Every Little Idea Makes a Difference</h2>
+
+        <p>
+            Thank you for being part of The Fur Corner.
+            We appreciate your interest, feedback and support.
+        </p>
+
+        <a href="pet-care.html" class="contact-back-button">
+            Explore Pet Care
+        </a>
+
+    </section>
+
+
+    <footer>
+
+        <h2>The Fur Corner</h2>
+
+        <p>A little more love for every companion</p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="adoption.html">Adoption</a>
+            <a href="pet-care.html">Pet Care</a>
+            <a href="training.html">Training</a>
+            <a href="shop.html">Pet Shop</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <p>© 2026 The Fur Corner. All rights reserved.</p>
+       
+
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="javascript/form.js"></script>
+
+</body>
+</html>

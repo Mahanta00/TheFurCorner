@@ -1,0 +1,545 @@
+.food-hero {
+    background-color: #F3EBDD;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 55px 8%;
+    min-height: 430px;
+}
+
+.food-hero-text {
+    flex: 1;
+    max-width: 550px;
+}
+
+.food-subtitle,
+.section-label {
+    color: #A9784E;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.food-hero-text h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 46px;
+    font-weight: 600;
+    color: #514033;
+    line-height: 1.15;
+    margin: 0 0 18px;
+}
+
+.food-hero-description {
+    color: #655548;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.food-hero-image {
+    flex: 1;
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(81, 64, 51, 0.12);
+}
+
+.food-hero-image img {
+    width: 100%;
+    height: 350px;
+    display: block;
+    object-fit: cover;
+}
+
+
+
+
+
+.food-button,
+.food-card-button {
+    display: inline-block;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: "Lato", Arial, sans-serif;
+    font-weight: 600;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.food-button {
+    padding: 12px 25px;
+    font-size: 14px;
+}
+
+.food-button:hover,
+.food-card-button:hover {
+    background-color: #514033;
+    transform: translateY(-2px);
+}
+
+.food-button:focus-visible,
+.food-card-button:focus-visible {
+    outline: 3px solid #B69A66;
+    outline-offset: 4px;
+}
+
+
+
+.food-intro {
+    background-color: #FAF8F4;
+    text-align: center;
+    padding: 65px 10%;
+}
+
+.food-intro h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 18px;
+}
+
+.food-intro > p:last-child {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #655548;
+}
+
+
+
+
+
+.food-container {
+    background-color: #F3EBDD;
+    padding: 65px 8%;
+}
+
+.food-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.food-heading h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.food-heading > p:last-child {
+    color: #655548;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+
+
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+
+
+
+.food-card {
+    background-color: #FAF8F4;
+    border: 1px solid #E3D3BD;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(81, 64, 51, 0.08);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(81, 64, 51, 0.14);
+}
+
+
+
+
+.food-card-image {
+    width: 100%;
+    height: 230px;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.food-card-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.food-card:hover .food-card-image img {
+    transform: scale(1.05);
+}
+
+
+
+
+.food-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    padding: 7px 13px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+
+
+.food-card-content {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.food-card-number {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.food-card h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 27px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 12px;
+}
+
+.food-card p,
+.food-card li {
+    color: #655548;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.food-card p {
+    margin: 0 0 12px;
+}
+
+.food-card ul {
+    padding-left: 20px;
+    margin: 10px 0 15px;
+}
+
+.food-card li {
+    margin-bottom: 6px;
+}
+
+
+
+
+
+.food-price {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid #E3D3BD;
+    padding-top: 15px;
+    margin-top: auto;
+    margin-bottom: 18px;
+}
+
+.food-price span {
+    color: #80634D;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.food-price strong {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 29px;
+    font-weight: 700;
+    color: #A9784E;
+}
+
+
+
+
+
+.food-card-button {
+    align-self: flex-start;
+    padding: 11px 20px;
+    font-size: 13px;
+    margin-top: 2px;
+}
+
+
+
+
+
+.food-tips {
+    background-color: #FAF8F4;
+    text-align: center;
+    padding: 65px 8%;
+}
+
+.food-tips > h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 35px;
+}
+
+.food-tips-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.food-tip {
+    background-color: #F3EBDD;
+    border: 1px solid #E3D3BD;
+    border-radius: 12px;
+    padding: 25px 20px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.food-tip:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(81, 64, 51, 0.10);
+}
+
+.food-tip span {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 700;
+    margin: 0 auto 15px;
+}
+
+.food-tip h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 23px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 12px;
+}
+
+.food-tip p {
+    color: #655548;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+
+
+
+.food-reminder {
+    background-color: #E3D3BD;
+    text-align: center;
+    padding: 65px 10%;
+}
+
+.food-reminder h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.food-reminder > p:not(.section-label) {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    color: #655548;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.food-reminder {
+    background-color: #FAF8F4;
+}
+
+
+
+
+
+@media screen and (max-width: 850px) {
+
+    .food-hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 7%;
+        gap: 30px;
+    }
+
+    .food-hero-text {
+        max-width: 700px;
+    }
+
+    .food-hero-text h2 {
+        font-size: 40px;
+    }
+
+    .food-hero-image {
+        width: 100%;
+    }
+
+    .food-hero-image img {
+        height: 320px;
+    }
+
+    .food-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .food-tips-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+
+
+@media screen and (max-width: 550px) {
+
+    .food-hero {
+        padding: 40px 6%;
+    }
+
+    .food-hero-text h2 {
+        font-size: 34px;
+    }
+
+    .food-hero-description {
+        font-size: 14px;
+    }
+
+    .food-hero-image img {
+        height: 230px;
+    }
+
+    .food-intro {
+        padding: 45px 7%;
+    }
+
+    .food-intro h2,
+    .food-heading h2,
+    .food-tips > h2,
+    .food-reminder h2 {
+        font-size: 32px;
+    }
+
+    .food-container {
+        padding: 45px 6%;
+    }
+
+    .food-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .food-card-image {
+        height: 220px;
+    }
+
+    .food-card-content {
+        padding: 22px;
+    }
+
+    .food-card h3 {
+        font-size: 25px;
+    }
+
+    .food-tips {
+        padding: 45px 6%;
+    }
+
+    .food-tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .food-reminder {
+        padding: 45px 7%;
+    }
+}
+
+
+.food-price-note {
+    color: #80634D;
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 750px;
+    margin: 15px auto 0;
+}
+
+.food-retailer {
+    background-color: #E3D3BD;
+    text-align: center;
+    padding: 65px 10%;
+}
+
+.food-retailer h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    color: #514033;
+    margin: 0 0 18px;
+}
+
+.food-retailer p:not(.section-label) {
+    max-width: 800px;
+    margin: 0 auto 18px;
+    color: #655548;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.food-retailer .food-button {
+    margin-top: 10px;
+}
+
+
+
+
+.food-reminder {
+    border-top: 3px solid #B69A66;
+}

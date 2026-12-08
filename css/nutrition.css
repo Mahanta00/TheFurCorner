@@ -1,0 +1,324 @@
+.nutrition-hero {
+    background-color: #F3EBDD;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 55px 8%;
+}
+
+.nutrition-hero-text {
+    flex: 1;
+    text-align: left;
+}
+
+.nutrition-subtitle,
+.section-label {
+    color: #A9784E;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.nutrition-hero-text h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    font-weight: 600;
+    color: #514033;
+    line-height: 1.15;
+    margin: 0 0 15px;
+}
+
+.nutrition-hero-text > p:not(.nutrition-subtitle) {
+    color: #655548;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.nutrition-hero-image {
+    flex: 1;
+    width: 100%;
+    max-width: 520px;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(81, 64, 51, 0.15);
+}
+
+.nutrition-hero-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+
+.nutrition-button {
+    display: inline-block;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    padding: 13px 28px;
+    border-radius: 5px;
+    font-family: "Lato", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.nutrition-button:hover {
+    background-color: #514033;
+    transform: translateY(-3px);
+}
+
+.nutrition-button:focus-visible {
+    outline: 3px solid #B69A66;
+    outline-offset: 4px;
+}
+
+
+.nutrition-intro {
+    background-color: #FAF8F4;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.nutrition-intro h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 40px;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.nutrition-intro > p:last-child {
+    max-width: 780px;
+    margin: 0 auto;
+    color: #655548;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+
+
+.nutrition-container {
+    padding: 60px 8%;
+    background-color: #F3EBDD;
+}
+
+.nutrition-heading {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #514033;
+    text-align: center;
+    margin: 0 0 35px;
+}
+
+
+.nutrition-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nutrition-card {
+    background-color: #FAF8F4;
+    padding: 30px;
+    border: 1px solid #E3D3BD;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(81, 64, 51, 0.08);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.nutrition-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 20px rgba(81, 64, 51, 0.13);
+}
+
+
+
+
+.nutrition-card-number {
+    width: 42px;
+    height: 42px;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Lato", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+
+
+
+.nutrition-card h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 27px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 12px;
+}
+
+
+
+
+.nutrition-card p {
+    color: #655548;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.nutrition-card ul {
+    padding-left: 20px;
+    margin-top: 12px;
+}
+
+.nutrition-card li {
+    color: #655548;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 7px;
+}
+
+
+
+
+.nutrition-reminder {
+    background-color: #E3D3BD;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.nutrition-reminder h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 36px;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.nutrition-reminder > p:not(.section-label) {
+    max-width: 750px;
+    margin: 0 auto 25px;
+    color: #655548;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+
+
+@media (max-width: 850px) {
+
+    .nutrition-hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nutrition-hero-text {
+        text-align: center;
+    }
+
+    .nutrition-hero-image {
+        max-width: 650px;
+    }
+
+}
+
+
+
+
+@media (max-width: 550px) {
+
+    .nutrition-hero {
+        padding: 40px 5%;
+    }
+
+    .nutrition-hero-text h2 {
+        font-size: 35px;
+    }
+
+    .nutrition-hero-image {
+        height: 250px;
+    }
+
+    .nutrition-intro {
+        padding: 40px 20px;
+    }
+
+    .nutrition-intro h2 {
+        font-size: 33px;
+    }
+
+    .nutrition-container {
+        padding: 40px 6%;
+    }
+
+    .nutrition-heading {
+        font-size: 32px;
+    }
+
+    .nutrition-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nutrition-card {
+        padding: 23px;
+    }
+
+    .nutrition-card h3 {
+        font-size: 25px;
+    }
+
+    .nutrition-reminder h2 {
+        font-size: 32px;
+    }
+
+}
+
+.info-toggle {
+    background-color: #A9784E;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 5px;
+    font-family: "Lato", sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.info-toggle:hover {
+    background-color: #514033;
+}
+
+.info-toggle:focus-visible {
+    outline: 3px solid #B69A66;
+    outline-offset: 3px;
+}
+
+.extra-info {
+    background-color: #FAF8F4;
+    border-left: 3px solid #B69A66;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.extra-info p {
+    margin: 0;
+    line-height: 1.8;
+}

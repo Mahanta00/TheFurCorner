@@ -1,191 +1,410 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>The Fur Corner | Everything For The Love of Pets</title>
+    <title>Pet Services | The Fur Corner</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="icon" type="image/png" href="images/favicon.png">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;500;600;700&display=swap" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<style>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/services.css">
 
-body {
-  margin: 0;
-  font-family: "Lato", Arial, sans-serif;
-  background-color: #F3EBDD;
-  color: #655548;
-}
-
-.header {
-    background-color: #FAF8F4;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-    padding: 20px 40px;
-}
-
-.logo {
-    width: 140px;
-    height: 140px;
-    object-fit: contain;
-}
-
-.header-text {
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-}
-
-
-.header h1 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 46px;
-    letter-spacing: 4px;
-    color: #514033;
-    margin: 0;
-}
-
-.header p {
-    color: #A9784E;
-    font-size: 12px;
-    letter-spacing: 2px;
-    margin: 5px 0 0;
-    text-align: center;
-}
-
-
-.topnav {
-  display: flex;
-  justify-content: center;
-  background-color: #E3D3BD;
-  flex-wrap: wrap;
-}
-
-.topnav a {
-  color: #514033;
-  text-align: center;
-  padding: 16px 20px;
-  text-decoration: none;
-  font-size: 15px;
-  transition:  0.3s;
-}
-
-.topnav a:hover {
-  background-color: #C9AE8F;
-  color: #FFFFFF;
-}
-
-.topnav a.active {
-  background-color: #A9784E;
-  color: white;
-}
-
-.hero {
-   text-align: center;
-   padding: 55px 20px 25px;
-   background-color: #F3EBDD;
-   margin-top: 0;
-}
-
-.hero h2 {
-   font-family: 'Cormorant Garamond', serif;
-   font-size: 50px;
-   font-weight: 600;
-   color: #514033;
-   margin-top: 0 0 15px;
-}
-
-.hero p {
-   font-size: 17px;
-   line-height: 1.9;
-   max-width: 750px;
-   margin: 0 auto;
-   color: #655548;
-}
-
-.hero-image {
-    max-width: 1000px;
-    width: 90%;
-    margin: 25px auto 55px;
-    overflow: hidden;
-    border-radius: 15px;
-    box-shadow: 0 5px 18px rgba(81, 64, 51, 0.12);
-}
-
-.hero-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-}
-
-.welcome {
-    background-color: #FAF8F4;
-    text-align: center;
-    padding: 55px 20px;
-    border-top: 1px solid #E3D3BD;
-    border-bottom: 1px solid #E3D3BD;
-}
-
-.welcome h2 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 40px;
-    color: #514033;
-    margin: 0 0 15px;
-}
-
-.welcome p {
-    max-width: 750px;
-    margin: auto;
-    font-size: 16px;
-    line-height: 1.9;
-    color: #655548;
-}
-    
-  
-
-  
-</style>
 </head>
+
 <body>
 
+    <div class="header">
 
-<div class="header">
-<img src="images/final.png"
-     alt="The Fur Corner Logo"
-     class="logo">
+        <img src="images/final.png"
+             alt="The Fur Corner Logo"
+             class="logo">
 
-<div class="header-text">
-  <h1>The Fur Corner</h1>
-  <p>A little more love for every companion</p>
-  </div>
+        <div class="header-text">
+            <h1>The Fur Corner</h1>
+            <p>A little more love for every companion</p>
+        </div>
 
-</div>
-
-
-<div class="topnav">
-  <a href="index.html">Home</a>
-  <a href="adoption.html">Adopt a Pet</a>
-  <a href="pet-care.html">Pet Care</a>
-  <a href="training.html">Training</a>
-  <a href="shop.html">Pet Shop</a>
-  <a class="active" href="services.html">Services</a>
-  <a href="contact.html">Contact</a>
-</div>
+    </div>
 
 
-<section class="hero">
-<h2>Discover Trusted Pet Services</h2>
-<p>Finding the right care for your pet should be easy.
-   Explore existing veterinary clinics, groomers,
-   pet sitters, dog walkers and professional trainers.
-   Discover service providers and connect with the
-   businesses that best suit your needs.
-</p>
-</section>
+    <div class="topnav">
+
+        <a href="index.html">Home</a>
+        <a href="adoption.html">Adopt a Pet</a>
+        <a href="pet-care.html">Pet Care</a>
+        <a href="training.html">Training</a>
+        <a href="shop.html">Pet Shop</a>
+        <a class="active" href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+
+    </div>
+
+
+    <section class="services-hero">
+
+        <div class="services-hero-text">
+
+            <p class="services-subtitle">
+                CARE • COMFORT • CONNECTION
+            </p>
+
+            <h2>Discover the Right Services for Your Pet</h2>
+
+            <p class="services-hero-description">
+                Finding suitable care for your companion should
+                be simple. Explore different pet services and
+                discover independent providers who can support
+                your pet's everyday needs.
+            </p>
+
+            <a href="#service-list" class="services-button">
+                Explore Services
+            </a>
+
+        </div>
+
+        <div class="services-hero-image">
+
+            <img src="images/services-hero.jpg"
+                 alt="A happy dog enjoying time outdoors">
+
+        </div>
+
+    </section>
+
+
+    <section class="services-intro">
+
+        <p class="section-label">
+            THE RIGHT CARE FOR EVERY COMPANION
+        </p>
+
+        <h2>Explore Pet Services</h2>
+
+        <p>
+            Every pet has different needs. Whether you are looking
+            for grooming, training, daycare or boarding, The Fur
+            Corner helps you explore available service options
+            and connect with independent providers.
+        </p>
+
+    </section>
+
+
+    <main class="services-container" id="service-list">
+
+        <div class="services-heading">
+
+            <p class="section-label">
+                FIND THE SUPPORT YOU NEED
+            </p>
+
+            <h2>Our Service Categories</h2>
+
+            <p>
+                Discover some of the services available through
+                independent pet-care providers.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+
+
+            <article class="service-card">
+
+                <div class="service-card-image">
+
+                    <img src="images/grooming-services.png"
+                         alt="Dog receiving a grooming session">
+
+                    <span class="service-tag">GROOMING</span>
+
+                </div>
+
+                <div class="service-card-content">
+
+                    <div class="service-number">01</div>
+
+                    <h3>Pet Grooming</h3>
+
+                    <p>
+                        Discover grooming providers who offer
+                        services to help maintain your pet's
+                        coat, skin and general appearance.
+                    </p>
+
+                    <ul>
+                        <li>Coat brushing and trimming</li>
+                        <li>Nail care</li>
+                        <li>Coat maintenance</li>
+                    </ul>
+
+                </div>
+
+            </article>
+
+
+            <article class="service-card">
+
+                <div class="service-card-image">
+
+                    <img src="images/training-service.jpg"
+                         alt="Dog learning a training command">
+
+                    <span class="service-tag">TRAINING</span>
+
+                </div>
+
+                <div class="service-card-content">
+
+                    <div class="service-number">02</div>
+
+                    <h3>Pet Training</h3>
+
+                    <p>
+                        Explore independent trainers who can
+                        help pets develop good habits, learn
+                        commands and build confidence.
+                    </p>
+
+                    <ul>
+                        <li>Puppy training</li>
+                        <li>Basic obedience</li>
+                        <li>Socialisation sessions</li>
+                    </ul>
+
+                </div>
+
+            </article>
+
+
+            <article class="service-card">
+
+                <div class="service-card-image">
+
+                    <img src="images/daycare-service.jpg"
+                         alt="Dogs playing together at daycare">
+
+                    <span class="service-tag">DAYCARE</span>
+
+                </div>
+
+                <div class="service-card-content">
+
+                    <div class="service-number">03</div>
+
+                    <h3>Pet Daycare</h3>
+
+                    <p>
+                        Find out about daytime care options
+                        where pets can receive attention,
+                        supervision and opportunities to play.
+                    </p>
+
+                    <ul>
+                        <li>Supervised daytime care</li>
+                        <li>Play and social activities</li>
+                        <li>Daily companionship</li>
+                    </ul>
+
+                </div>
+
+            </article>
+
+
+            <article class="service-card">
+
+                <div class="service-card-image">
+
+                    <img src="images/boarding-service.jpg"
+                         alt="Dog relaxing in a comfortable boarding space">
+
+                    <span class="service-tag">BOARDING</span>
+
+                </div>
+
+                <div class="service-card-content">
+
+                    <div class="service-number">04</div>
+
+                    <h3>Pet Boarding</h3>
+
+                    <p>
+                        Explore accommodation options for
+                        pets when owners are travelling or
+                        need temporary care.
+                    </p>
+
+                    <ul>
+                        <li>Pet boarding facilities</li>
+                        <li>Home boarding options</li>
+                        <li>Short and longer stays</li>
+                    </ul>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </main>
+
+
+    <section class="services-how-it-works">
+
+        <p class="section-label">
+            SIMPLE STEPS, BETTER CONNECTIONS
+        </p>
+
+        <h2>How The Fur Corner Works</h2>
+
+        <p class="services-steps-intro">
+            We make it easier to explore pet services
+            and connect with independent providers.
+        </p>
+
+
+        <div class="services-steps">
+
+            <article class="service-step">
+
+                <span>01</span>
+
+                <h3>Explore</h3>
+
+                <p>
+                    Browse different service categories
+                    and discover the options available
+                    for your companion.
+                </p>
+
+            </article>
+
+
+            <article class="service-step">
+
+                <span>02</span>
+
+                <h3>Compare</h3>
+
+                <p>
+                    Research providers, check their
+                    experience and consider which
+                    services suit your pet.
+                </p>
+
+            </article>
+
+
+            <article class="service-step">
+
+                <span>03</span>
+
+                <h3>Connect</h3>
+
+                <p>
+                    Contact your chosen provider directly
+                    to ask questions and discuss
+                    arranging a service.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section class="services-providers">
+
+        <div class="services-provider-content">
+
+            <p class="section-label">
+                A PLATFORM THAT CONNECTS
+            </p>
+
+            <h2>Connecting Pet Owners with Independent Providers</h2>
+
+            <p>
+                The Fur Corner is a pet discovery platform.
+                We do not directly provide grooming, training,
+                daycare or boarding services. Instead, our aim
+                is to help pet owners explore their options
+                and connect with existing independent providers.
+            </p>
+
+            <p>
+                Before arranging a service, always check the
+                provider's experience, qualifications, facilities,
+                reviews and suitability for your companion.
+            </p>
+
+            <a href="contact.html" class="services-button">
+                Contact Us
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <section class="services-reminder">
+
+        <p class="section-label">
+            A LITTLE CARE GOES A LONG WAY
+        </p>
+
+        <h2>Every Companion Deserves the Best Care</h2>
+
+        <p>
+            Take time to understand your pet's needs and
+            choose services that support their comfort,
+            safety and wellbeing.
+        </p>
+
+        <a href="pet-care.html" class="services-button">
+            Explore Pet Care
+        </a>
+
+    </section>
+
+
+    <footer>
+
+        <h2>The Fur Corner</h2>
+
+        <p>A little more love for every companion</p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="adoption.html">Adoption</a>
+            <a href="pet-care.html">Pet Care</a>
+            <a href="training.html">Training</a>
+            <a href="shop.html">Pet Shop</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 The Fur Corner. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>

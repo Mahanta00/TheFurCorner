@@ -1,0 +1,371 @@
+.care-hero {
+    background-color: #F3EBDD;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 55px 8%;
+    text-align: left;
+}
+
+.care-hero-text {
+    flex: 1;
+}
+
+.care-subtitle {
+    color: #A9784E;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.care-hero-text h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    font-weight: 600;
+    color: #514033;
+    line-height: 1.15;
+    margin: 0 0 18px;
+}
+
+.care-hero-text-description {
+    color: #655548;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.care-hero-image {
+    flex: 1;
+    width: 100%;
+    max-width: 520px;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(81, 64, 51, 0.15);
+}
+
+.care-hero-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+
+
+.pet-care-container {
+    padding: 65px 7%;
+    background-color: #FAF8F4;
+}
+
+.care-heading {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 45px;
+}
+
+.care-heading h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.pet-care-intro {
+    color: #655548;
+    font-size: 16px;
+    line-height: 1.9;
+    margin: 0 auto;
+}
+
+
+
+.pet-care-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.pet-card {
+    background-color: #FFFFFF;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(81, 64, 51, 0.09);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pet-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 9px 22px rgba(81, 64, 51, 0.15);
+}
+
+.pet-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.pet-card-content {
+    padding: 25px;
+}
+
+.pet-card h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 12px;
+}
+
+.pet-card p {
+    color: #655548;
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 100px;
+}
+
+.pet-card a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #A9784E;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.pet-card a:hover {
+    color: #514033;
+    text-decoration: underline;
+}
+
+
+
+
+.care-reminder {
+    background-color: #E3D3BD;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.care-reminder h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 36px;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.care-reminder p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    color: #655548;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.care-button {
+    display: inline-block;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.care-button:hover {
+    background-color: #514033;
+}
+
+
+@media (max-width: 850px) {
+
+    .pet-care-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .care-hero h2 {
+        font-size: 42px;
+    }
+
+}
+
+
+@media (max-width: 850px) {
+    .care-hero {
+        gap: 25px;
+        padding: 45px 6%;
+    }
+
+    .care-hero-text h2 {
+        font-size: 38px;
+    }
+
+    .care-hero-text-description {
+        font-size: 15px;
+    }
+
+    .care-hero-image {
+        height: 290px;
+    }
+
+
+    .pet-care-container {
+        padding: 55px 6%;
+    }
+
+    .pet-care-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+    }
+
+    .pet-card img {
+        height: 200px;
+    }
+
+    .pet-card-content {
+        padding: 22px;
+    }
+
+    .pet-card p {
+        min-height: auto;
+    }
+
+    .care-reminder {
+        padding: 45px 25px;
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    /* Hero section */
+    .care-hero {
+        flex-direction: column;
+        padding: 40px 6%;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .care-hero-text {
+        width: 100%;
+    }
+
+    .care-subtitle {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .care-hero-text h2 {
+        font-size: 34px;
+        line-height: 1.2;
+    }
+
+    .care-hero-text-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .care-hero-image {
+        width: 100%;
+        max-width: 100%;
+        height: 240px;
+    }
+
+
+    .pet-care-container {
+        padding: 40px 6%;
+    }
+
+    .care-heading {
+        margin-bottom: 30px;
+    }
+
+    .care-heading h2 {
+        font-size: 31px;
+    }
+
+    .pet-care-intro {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+
+    .pet-care-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .pet-card img {
+        height: 220px;
+    }
+
+    .pet-card-content {
+        padding: 22px;
+    }
+
+    .pet-card h3 {
+        font-size: 25px;
+    }
+
+    .pet-card p {
+        font-size: 14px;
+        min-height: auto;
+    }
+
+    .pet-card a {
+        margin-top: 8px;
+    }
+
+
+    .care-reminder {
+        padding: 40px 20px;
+    }
+
+    .care-reminder h2 {
+        font-size: 30px;
+    }
+
+    .care-reminder p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .care-button {
+        padding: 12px 24px;
+    }
+
+}
+
+
+
+@media (max-width: 380px) {
+
+    .care-hero-text h2 {
+        font-size: 30px;
+    }
+
+    .care-hero-image {
+        height: 210px;
+    }
+
+    .care-heading h2 {
+        font-size: 28px;
+    }
+
+    .pet-card img {
+        height: 190px;
+    }
+
+    .care-reminder h2 {
+        font-size: 27px;
+    }
+
+}

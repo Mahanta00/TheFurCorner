@@ -1,0 +1,552 @@
+.grooming-hero {
+    background-color: #F3EBDD;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 55px 8%;
+    text-align: left;
+}
+
+.grooming-hero-text {
+    flex: 1;
+}
+
+.grooming-subtitle,
+.section-label {
+    color: #A9784E;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.grooming-hero-text h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    font-weight: 600;
+    color: #514033;
+    line-height: 1.15;
+    margin: 0 0 18px;
+}
+
+.grooming-hero-description {
+    color: #655548;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.grooming-hero-image {
+    flex: 1;
+    width: 100%;
+    max-width: 520px;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(81, 64, 51, 0.15);
+}
+
+.grooming-hero-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+
+
+.grooming-button {
+    display: inline-block;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    padding: 13px 28px;
+    border-radius: 5px;
+    font-family: "Lato", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.grooming-button:hover {
+    background-color: #514033;
+    transform: translateY(-3px);
+}
+
+.grooming-button:focus-visible {
+    outline: 3px solid #514033;
+    outline-offset: 4px;
+}
+
+
+
+
+.grooming-intro {
+    background-color: #FAF8F4;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.grooming-intro h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.grooming-intro > p:last-child {
+    max-width: 800px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #655548;
+}
+
+
+ 
+
+.grooming-container {
+    background-color: #F3EBDD;
+    padding: 60px 8%;
+}
+
+.grooming-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.grooming-heading h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.grooming-heading > p {
+    color: #655548;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.grooming-price-note {
+    max-width: 750px;
+    margin: 12px auto 0;
+    font-size: 13px !important;
+    color: #80634D !important;
+}
+
+
+
+
+.grooming-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+
+
+.grooming-card {
+    background-color: #FAF8F4;
+    border: 1px solid #E3D3BD;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(81, 64, 51, 0.07);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.grooming-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(81, 64, 51, 0.12);
+}
+
+
+
+
+.grooming-card-image {
+    width: 100%;
+    height: 230px;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.grooming-card-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.grooming-card:hover .grooming-card-image img {
+    transform: scale(1.05);
+}
+
+
+
+
+.grooming-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    padding: 7px 13px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+
+
+.grooming-card-content {
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.grooming-card-number {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.grooming-card h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 27px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 12px;
+}
+
+.grooming-card p,
+.grooming-card li {
+    color: #655548;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.grooming-card ul {
+    padding-left: 20px;
+    margin: 15px 0;
+}
+
+.grooming-card li {
+    margin-bottom: 7px;
+}
+
+
+
+
+
+.grooming-price {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid #E3D3BD;
+    padding-top: 15px;
+    margin-top: auto;
+    margin-bottom: 18px;
+}
+
+.grooming-price span {
+    color: #80634D;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.grooming-price strong {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 29px;
+    font-weight: 700;
+    color: #A9784E;
+}
+
+
+
+
+.grooming-card-button {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    padding: 11px 20px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.grooming-card-button:hover {
+    background-color: #514033;
+    transform: translateY(-2px);
+}
+
+.grooming-card-button:focus-visible {
+    outline: 3px solid #514033;
+    outline-offset: 4px;
+}
+
+
+
+
+
+.grooming-tips {
+    background-color: #FAF8F4;
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.grooming-tips > h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 35px;
+}
+
+.grooming-tips-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.grooming-tip {
+    background-color: #F3EBDD;
+    border: 1px solid #E3D3BD;
+    border-radius: 12px;
+    padding: 25px 20px;
+    transition: transform 0.3s ease;
+}
+
+.grooming-tip:hover {
+    transform: translateY(-5px);
+}
+
+.grooming-tip span {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 700;
+    margin: 0 auto 15px;
+}
+
+.grooming-tip h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 23px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 12px;
+}
+
+.grooming-tip p {
+    color: #655548;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+
+
+
+.grooming-retailer {
+    background-color: #F3EBDD;
+    text-align: center;
+    padding: 55px 20px;
+    border-top: 1px solid #E3D3BD;
+}
+
+.grooming-retailer h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.grooming-retailer > p:last-child {
+    max-width: 800px;
+    margin: auto;
+    color: #655548;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+
+
+.grooming-reminder {
+    background-color: #E3D3BD;
+    text-align: center;
+    padding: 55px 20px;
+    border-top: 3px solid #B69A66;
+}
+
+.grooming-reminder h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.grooming-reminder > p:not(.section-label) {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    color: #655548;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.grooming-back {
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0;
+    color: #514033;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.grooming-back:hover {
+    color: #A9784E;
+    text-decoration: underline;
+}
+
+.grooming-back:focus-visible {
+    outline: 2px solid #514033;
+    outline-offset: 4px;
+}
+
+
+
+
+@media (max-width: 850px) {
+
+    .grooming-hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .grooming-hero-image {
+        width: 100%;
+        max-width: 650px;
+    }
+
+    .grooming-hero-text h2 {
+        font-size: 42px;
+    }
+
+    .grooming-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grooming-tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+
+
+@media (max-width: 550px) {
+
+    .grooming-hero {
+        padding: 40px 5%;
+    }
+
+    .grooming-hero-text h2 {
+        font-size: 35px;
+    }
+
+    .grooming-hero-image {
+        height: 250px;
+    }
+
+    .grooming-intro {
+        padding: 40px 20px;
+    }
+
+    .grooming-intro h2 {
+        font-size: 33px;
+    }
+
+    .grooming-container {
+        padding: 40px 6%;
+    }
+
+    .grooming-heading h2 {
+        font-size: 32px;
+    }
+
+    .grooming-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .grooming-card-content {
+        padding: 23px;
+    }
+
+    .grooming-card h3 {
+        font-size: 25px;
+    }
+
+    .grooming-tips {
+        padding: 40px 6%;
+    }
+
+    .grooming-tips > h2 {
+        font-size: 33px;
+    }
+
+    .grooming-tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .grooming-retailer {
+        padding: 40px 20px;
+    }
+
+    .grooming-retailer h2 {
+        font-size: 32px;
+    }
+
+    .grooming-reminder h2 {
+        font-size: 32px;
+    }
+
+}

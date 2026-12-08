@@ -1,185 +1,431 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>The Fur Corner | Everything For The Love of Pets</title>
+    <title>Pet Training | The Fur Corner</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="icon" type="image/png" href="images/favicon.png">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;500;600;700&display=swap" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<style>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/training.css">
 
-body {
-  margin: 0;
-  font-family: "Lato", Arial, sans-serif;
-  background-color: #F3EBDD;
-  color: #655548;
-}
-
-.header {
-    background-color: #FAF8F4;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-    padding: 20px 40px;
-}
-
-.logo {
-    width: 140px;
-    height: 140px;
-    object-fit: contain;
-}
-
-.header-text {
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-}
-
-
-.header h1 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 46px;
-    letter-spacing: 4px;
-    color: #514033;
-    margin: 0;
-}
-
-.header p {
-    color: #A9784E;
-    font-size: 12px;
-    letter-spacing: 2px;
-    margin: 5px 0 0;
-    text-align: center;
-}
-
-
-.topnav {
-  display: flex;
-  justify-content: center;
-  background-color: #E3D3BD;
-  flex-wrap: wrap;
-}
-
-.topnav a {
-  color: #514033;
-  text-align: center;
-  padding: 16px 20px;
-  text-decoration: none;
-  font-size: 15px;
-  transition:  0.3s;
-}
-
-.topnav a:hover {
-  background-color: #C9AE8F;
-  color: #FFFFFF;
-}
-
-.topnav a.active {
-  background-color: #A9784E;
-  color: white;
-}
-
-.hero {
-   text-align: center;
-   padding: 55px 20px 25px;
-   background-color: #F3EBDD;
-   margin-top: 0;
-}
-
-.hero h2 {
-   font-family: 'Cormorant Garamond', serif;
-   font-size: 50px;
-   font-weight: 600;
-   color: #514033;
-   margin-top: 0 0 15px;
-}
-
-.hero p {
-   font-size: 17px;
-   line-height: 1.9;
-   max-width: 750px;
-   margin: 0 auto;
-   color: #655548;
-}
-
-.hero-image {
-    max-width: 1000px;
-    width: 90%;
-    margin: 25px auto 55px;
-    overflow: hidden;
-    border-radius: 15px;
-    box-shadow: 0 5px 18px rgba(81, 64, 51, 0.12);
-}
-
-.hero-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-}
-
-.welcome {
-    background-color: #FAF8F4;
-    text-align: center;
-    padding: 55px 20px;
-    border-top: 1px solid #E3D3BD;
-    border-bottom: 1px solid #E3D3BD;
-}
-
-.welcome h2 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 40px;
-    color: #514033;
-    margin: 0 0 15px;
-}
-
-.welcome p {
-    max-width: 750px;
-    margin: auto;
-    font-size: 16px;
-    line-height: 1.9;
-    color: #655548;
-}
-    
-  
-
-  
-</style>
 </head>
+
 <body>
 
 
-<div class="header">
-<img src="images/final.png"
-     alt="The Fur Corner Logo"
-     class="logo">
+    <div class="header">
 
-<div class="header-text">
-  <h1>The Fur Corner</h1>
-  <p>A little more love for every companion</p>
-  </div>
+        <img src="images/final.png"
+             alt="The Fur Corner Logo"
+             class="logo">
 
-</div>
+        <div class="header-text">
+            <h1>The Fur Corner</h1>
+            <p>A little more love for every companion</p>
+        </div>
 
-<div class="topnav">
-  <a href="index.html">Home</a>
-  <a href="adoption.html">Adopt a Pet</a>
-  <a href="pet-care.html">Pet Care</a>
-  <a class="active" href="training.html">Training</a>
-  <a href="shop.html">Pet Shop</a>
-  <a href="services.html">Services</a>
-  <a href="contact.html">Contact</a>
-</div>
+    </div>
 
-<section class="hero">
-  <h2>Learn, Grow & Thrive</h2>
-    <p>Discover effective training techniques and tips to help your pets learn and grow. 
-        From basic obedience to advanced skills, find guidance on positive reinforcement, behavior management, and creating a strong bond with your furry companions. 
-        Explore resources to make training a fun and rewarding experience for both you and your pets.</p>
+
+    <div class="topnav">
+
+        <a href="index.html">Home</a>
+        <a href="adoption.html">Adopt a Pet</a>
+        <a href="pet-care.html">Pet Care</a>
+        <a class="active" href="training.html">Training</a>
+        <a href="shop.html">Pet Shop</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+
+    </div>
+
+
+    <section class="training-hero">
+
+        <div class="training-hero-text">
+
+            <p class="training-subtitle">
+                LEARNING, PATIENCE & POSITIVE REINFORCEMENT
+            </p>
+
+            <h2>Building Better Bonds Through Training</h2>
+
+            <p class="training-hero-description">
+                Training is more than teaching commands.
+                It is about building trust, encouraging good behaviour
+                and strengthening the relationship between you
+                and your companion. Discover helpful guidance
+                to make learning a positive experience.
+            </p>
+
+        </div>
+
+        <div class="training-hero-image">
+
+            <img src="images/training.jpg"
+                 alt="A dog learning with its owner during a training session">
+
+        </div>
+
+    </section>
+
+
+    <section class="training-intro">
+
+        <p class="section-label">LEARN TOGETHER, GROW TOGETHER</p>
+
+        <h2>Why Is Pet Training Important?</h2>
+
+        <p>
+            Training helps pets understand everyday expectations
+            and develop useful behaviours. With patience,
+            consistency and positive encouragement, owners can
+            help their pets become more confident and comfortable
+            in different situations.
+        </p>
+
+    </section>
+
+
+    <main class="training-container">
+
+
+        <section class="training-card">
+
+            <div class="training-card-number">01</div>
+
+            <h3>Basic Commands</h3>
+
+            <p>
+                Teaching simple commands can help pets understand
+                instructions and make everyday activities easier.
+                Start with short and simple training sessions.
+            </p>
+
+            <ul>
+                <li>Sit</li>
+                <li>Stay</li>
+                <li>Come</li>
+                <li>Leave it</li>
+            </ul>
+
+            <button class="info-toggle" type="button"
+                    aria-expanded="false"
+                    aria-controls="training-info-1">
+                Read More
+            </button>
+
+            <div class="extra-info" id="training-info-1" hidden>
+                <p>
+                    Begin with one command at a time in a quiet
+                    environment. Use a clear word, reward the
+                    behaviour you want and repeat the exercise
+                    in short sessions. Gradually practise in
+                    different places as your pet becomes more
+                    comfortable with the command.
+                </p>
+            </div>
+
+        </section>
+
+
+        <section class="training-card">
+
+            <div class="training-card-number">02</div>
+
+            <h3>Toilet Training</h3>
+
+            <p>
+                Establishing a consistent toilet routine can help
+                young pets learn where and when they should
+                relieve themselves.
+            </p>
+
+            <ul>
+                <li>Establish regular toilet breaks.</li>
+                <li>Choose a suitable toilet area.</li>
+                <li>Reward successful behaviour.</li>
+                <li>Be patient with accidents.</li>
+            </ul>
+
+            <button class="info-toggle" type="button"
+                    aria-expanded="false"
+                    aria-controls="training-info-2">
+                Read More
+            </button>
+
+            <div class="extra-info" id="training-info-2" hidden>
+                <p>
+                    Take puppies to their toilet area after waking,
+                    eating, drinking and playing. Reward them
+                    immediately when they use the correct area.
+                    Clean accidents thoroughly and avoid punishment.
+                    Different animals and ages may require
+                    different toilet-training approaches.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="training-card">
+
+            <div class="training-card-number">03</div>
+
+            <h3>Leash Training</h3>
+
+            <p>
+                Leash training can help dogs enjoy safer and more
+                comfortable walks while learning to walk calmly
+                alongside their owners.
+            </p>
+
+            <ul>
+                <li>Introduce the collar or harness gradually.</li>
+                <li>Allow your dog to become comfortable with the lead.</li>
+                <li>Reward calm walking.</li>
+                <li>Practise in quiet areas first.</li>
+            </ul>
+
+            <button class="info-toggle" type="button"
+                    aria-expanded="false"
+                    aria-controls="training-info-3">
+                Read More
+            </button>
+
+            <div class="extra-info" id="training-info-3" hidden>
+                <p>
+                    Start indoors or in a quiet outdoor space.
+                    Encourage your dog to walk beside you using
+                    praise and suitable rewards. Keep early
+                    sessions short and gradually introduce
+                    more distractions. Always use properly
+                    fitted walking equipment.
+                </p>
+            </div>
+
+        </section>
+
+
+        <section class="training-card">
+
+            <div class="training-card-number">04</div>
+
+            <h3>Positive Reinforcement</h3>
+
+            <p>
+                Positive reinforcement encourages pets to repeat
+                desirable behaviours by rewarding them when
+                they do something correctly.
+            </p>
+
+            <ul>
+                <li>Use appropriate treats.</li>
+                <li>Offer praise and encouragement.</li>
+                <li>Reward good behaviour promptly.</li>
+                <li>Keep training enjoyable.</li>
+            </ul>
+
+            <button class="info-toggle" type="button"
+                    aria-expanded="false"
+                    aria-controls="training-info-4">
+                Read More
+            </button>
+
+            <div class="extra-info" id="training-info-4" hidden>
+                <p>
+                    Rewards can include small treats, favourite
+                    toys, praise or playtime. Choose something
+                    your pet enjoys and offer it immediately
+                    after the desired behaviour. Avoid frightening
+                    or physically punishing your pet, as this
+                    can damage trust and create fear.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="training-card">
+
+            <div class="training-card-number">05</div>
+
+            <h3>Socialisation</h3>
+
+            <p>
+                Socialisation helps pets become familiar with
+                different environments, people, sounds and
+                experiences in a safe and positive way.
+            </p>
+
+            <ul>
+                <li>Introduce new experiences gradually.</li>
+                <li>Allow pets to explore at their own pace.</li>
+                <li>Reward calm and confident behaviour.</li>
+                <li>Respect signs of fear or discomfort.</li>
+            </ul>
+
+            <button class="info-toggle" type="button"
+                    aria-expanded="false"
+                    aria-controls="training-info-5">
+                Read More
+            </button>
+
+            <div class="extra-info" id="training-info-5" hidden>
+                <p>
+                    Introduce new situations gradually and avoid
+                    overwhelming your pet. For puppies, follow
+                    appropriate veterinary vaccination advice
+                    before visiting public areas. Socialisation
+                    should be positive and suited to the animal's
+                    age, health and personality.
+                </p>
+            </div>
+
+        </section>
+
+
+
+        <section class="training-card">
+
+            <div class="training-card-number">06</div>
+
+            <h3>Behaviour and Patience</h3>
+
+            <p>
+                Every pet learns differently. Understanding
+                behaviour and recognising individual needs
+                can make training more successful.
+            </p>
+
+            <ul>
+                <li>Use patience and consistency.</li>
+                <li>Keep sessions short and manageable.</li>
+                <li>Recognise signs of stress.</li>
+                <li>Celebrate small improvements.</li>
+            </ul>
+
+            <button class="info-toggle" type="button"
+                    aria-expanded="false"
+                    aria-controls="training-info-6">
+                Read More
+            </button>
+
+            <div class="extra-info" id="training-info-6" hidden>
+                <p>
+                    Avoid expecting immediate results. Some pets
+                    need more time and repetition than others.
+                    If your pet develops sudden or concerning
+                    behaviour changes, consider speaking with
+                    a veterinarian or a suitably qualified
+                    positive-reinforcement trainer.
+                </p>
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <section class="training-tips">
+
+        <p class="section-label">A LITTLE GUIDANCE GOES A LONG WAY</p>
+
+        <h2>Helpful Training Tips</h2>
+
+        <div class="training-tips-container">
+
+            <div class="training-tip">
+                <h3>Be Consistent</h3>
+                <p>
+                    Use the same commands and routines
+                    to help your pet understand what you expect.
+                </p>
+            </div>
+
+            <div class="training-tip">
+                <h3>Keep It Short</h3>
+                <p>
+                    Short and enjoyable sessions can help
+                    maintain your pet's interest.
+                </p>
+            </div>
+
+            <div class="training-tip">
+                <h3>Reward Progress</h3>
+                <p>
+                    Celebrate small improvements and
+                    encourage positive behaviour.
+                </p>
+            </div>
+
+            <div class="training-tip">
+                <h3>Be Patient</h3>
+                <p>
+                    Give your companion time to learn
+                    at their own pace.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="training-reminder">
+
+        <h2>Every Pet Deserves a Positive Learning Experience</h2>
+
+        <p>
+            Training takes time, understanding and consistency.
+            Celebrate every little achievement and remember
+            that building trust is just as important as
+            learning new skills.
+        </p>
+
+        <a href="services.html" class="training-button">
+            Explore Pet Services
+        </a>
+
+    </section>
+
+
+    <footer>
+
+        <h2>The Fur Corner</h2>
+
+        <p>A little more love for every companion</p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="adoption.html">Adoption</a>
+            <a href="pet-care.html">Pet Care</a>
+            <a href="training.html">Training</a>
+            <a href="shop.html">Pet Shop</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 The Fur Corner. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="javascript/information.js"></script>
+
+</body>
+</html>

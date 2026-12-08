@@ -1,0 +1,534 @@
+.bedding-hero {
+    background-color: #F3EBDD;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 55px 8%;
+    text-align: left;
+}
+
+.bedding-hero-text {
+    flex: 1;
+}
+
+.bedding-subtitle,
+.section-label {
+    color: #A9784E;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.bedding-hero-text h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    font-weight: 600;
+    color: #514033;
+    line-height: 1.15;
+    margin: 0 0 18px;
+}
+
+.bedding-hero-description {
+    color: #655548;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.bedding-hero-image {
+    flex: 1;
+    width: 100%;
+    max-width: 520px;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(81, 64, 51, 0.15);
+}
+
+.bedding-hero-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+
+
+.bedding-button {
+    display: inline-block;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    padding: 13px 28px;
+    border-radius: 5px;
+    font-family: "Lato", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.bedding-button:hover {
+    background-color: #514033;
+    transform: translateY(-3px);
+}
+
+.bedding-button:focus-visible {
+    outline: 3px solid #514033;
+    outline-offset: 4px;
+}
+
+
+
+
+
+.bedding-intro {
+    background-color: #FAF8F4;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.bedding-intro h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.bedding-intro > p:last-child {
+    max-width: 800px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #655548;
+}
+
+
+
+
+
+.bedding-container {
+    background-color: #F3EBDD;
+    padding: 60px 8%;
+}
+
+.bedding-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.bedding-heading h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.bedding-heading > p {
+    color: #655548;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.bedding-heading .bedding-price-note {
+    max-width: 700px;
+    margin: 15px auto 0;
+    color: #80634D;
+    font-size: 13px;
+    font-style: italic;
+}
+
+
+
+
+
+.bedding-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+
+
+.bedding-card {
+    background-color: #FAF8F4;
+    border: 1px solid #E3D3BD;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(81, 64, 51, 0.07);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.bedding-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(81, 64, 51, 0.12);
+}
+
+
+
+
+.bedding-card-image {
+    width: 100%;
+    height: 230px;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.bedding-card-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.bedding-card:hover .bedding-card-image img {
+    transform: scale(1.05);
+}
+
+
+
+
+.bedding-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    padding: 7px 13px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+
+
+
+
+.bedding-card-content {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.bedding-card-number {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.bedding-card h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 27px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 12px;
+}
+
+.bedding-card p,
+.bedding-card li {
+    color: #655548;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.bedding-card ul {
+    padding-left: 20px;
+    margin: 15px 0;
+}
+
+.bedding-card li {
+    margin-bottom: 7px;
+}
+
+
+
+
+.bedding-price {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid #E3D3BD;
+    padding-top: 15px;
+    margin-top: auto;
+    margin-bottom: 18px;
+}
+
+.bedding-price span {
+    color: #80634D;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.bedding-price strong {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 29px;
+    font-weight: 700;
+    color: #A9784E;
+}
+
+
+
+
+
+.bedding-card-button {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    padding: 11px 20px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.bedding-card-button:hover {
+    background-color: #514033;
+    transform: translateY(-2px);
+}
+
+.bedding-card-button:focus-visible {
+    outline: 3px solid #514033;
+    outline-offset: 4px;
+}
+
+
+
+
+.bedding-tips {
+    background-color: #FAF8F4;
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.bedding-tips > h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 35px;
+}
+
+.bedding-tips-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.bedding-tip {
+    background-color: #F3EBDD;
+    border: 1px solid #E3D3BD;
+    border-radius: 12px;
+    padding: 25px 20px;
+    transition: transform 0.3s ease;
+}
+
+.bedding-tip:hover {
+    transform: translateY(-5px);
+}
+
+.bedding-tip span {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #A9784E;
+    color: #FFFFFF;
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 700;
+    margin: 0 auto 15px;
+}
+
+.bedding-tip h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 23px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 12px;
+}
+
+.bedding-tip p {
+    color: #655548;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+
+
+
+.bedding-retailer {
+    background-color: #E3D3BD;
+    text-align: center;
+    padding: 55px 20px;
+    border-top: 2px solid #B69A66;
+}
+
+.bedding-retailer h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.bedding-retailer > p:not(.section-label) {
+    max-width: 750px;
+    margin: 0 auto;
+    color: #655548;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+
+
+.bedding-reminder {
+    background-color: #FAF8F4;
+    text-align: center;
+    padding: 55px 20px;
+    border-top: 2px solid #B69A66;
+}
+
+.bedding-reminder h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #514033;
+    margin: 0 0 15px;
+}
+
+.bedding-reminder > p:not(.section-label) {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    color: #655548;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+
+
+@media (max-width: 850px) {
+
+    .bedding-hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .bedding-hero-image {
+        width: 100%;
+        max-width: 650px;
+    }
+
+    .bedding-hero-text h2 {
+        font-size: 42px;
+    }
+
+    .bedding-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bedding-tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+
+
+@media (max-width: 550px) {
+
+    .bedding-hero {
+        padding: 40px 5%;
+    }
+
+    .bedding-hero-text h2 {
+        font-size: 35px;
+    }
+
+    .bedding-hero-image {
+        height: 250px;
+    }
+
+    .bedding-intro {
+        padding: 40px 20px;
+    }
+
+    .bedding-intro h2 {
+        font-size: 33px;
+    }
+
+    .bedding-container {
+        padding: 40px 6%;
+    }
+
+    .bedding-heading h2 {
+        font-size: 32px;
+    }
+
+    .bedding-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .bedding-card-content {
+        padding: 23px;
+    }
+
+    .bedding-card h3 {
+        font-size: 25px;
+    }
+
+    .bedding-tips {
+        padding: 40px 6%;
+    }
+
+    .bedding-tips > h2 {
+        font-size: 33px;
+    }
+
+    .bedding-tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bedding-retailer {
+        padding: 40px 20px;
+    }
+
+    .bedding-retailer h2 {
+        font-size: 32px;
+    }
+
+    .bedding-reminder h2 {
+        font-size: 32px;
+    }
+
+}
